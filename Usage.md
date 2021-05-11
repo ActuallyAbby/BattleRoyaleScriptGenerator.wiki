@@ -4,7 +4,7 @@ Once given a token, the application will start up and display the guild selectio
 Select your guild from the list and click **Choose**  
 
 This is the main application window  
-![](https://i.imgur.com/JPMyWG7.png)
+![](https://i.imgur.com/Xz94Esl.png)
 ### Guide
 Label | Function
 ----- | --------
