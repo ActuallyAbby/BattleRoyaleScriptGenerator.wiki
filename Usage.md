@@ -1,5 +1,6 @@
 Once given a token, the application will start up and display the guild selection screen
 
+
 ![](https://i.imgur.com/UVm37Ud.png)  
 Select your guild from the list and click **Choose**  
 
