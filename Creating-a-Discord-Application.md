@@ -1,6 +1,5 @@
 ## Creating the Bot user
 
-
 Head over to the [Discord Developer Portal](https://discordapp.com/developers/applications/)
 
 Click New Application  
